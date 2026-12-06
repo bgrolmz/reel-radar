@@ -1,0 +1,10 @@
+.env
+profile.md
+.venv/
+venv/
+__pycache__/
+downloads/
+*.zip
+*.mp4
+data/
+.wrangler/

@@ -1,0 +1,11 @@
+name = "reel-radar-webhook"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# KV namespace id is filled in after: npx wrangler kv namespace create EVENTS
+[[kv_namespaces]]
+binding = "EVENTS"
+id = "<your-kv-namespace-id>"
+
+# Secrets (never in this file): APP_SECRET, VERIFY_TOKEN, PULL_TOKEN
+#   npx wrangler secret put APP_SECRET
